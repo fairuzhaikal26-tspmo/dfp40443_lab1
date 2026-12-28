@@ -4,7 +4,7 @@ date_default_timezone_set('Asia/Kuala_Lumpur');
 header('Content-Type: application/json; charset=utf-8');
 
 $system_status = [
-    'status' = > 'success',
+    'status' => 'success',
     'course' => 'DFP40443 Full Stack Web Development',
     'server' => [
         'software' => $_SERVER['SERVER_SOFTWARE'] ?? 'Tidak diketahui',
@@ -16,4 +16,4 @@ $system_status = [
     'time' => date ('d/m/Y H:i:s'),
 ];
 http_response_code(200);
-echo json_encode($system_status, JSON_PRETTY_PRINT | JSON_UNESCPAED_SLASHES);
+echo json_encode($system_status, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES);

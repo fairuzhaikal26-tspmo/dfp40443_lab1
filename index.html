@@ -14,7 +14,7 @@
             try{
                 const response = await fetch('api_test.php');
                 const data = await response.json();
-                result.textContent = '$(data.message) PHP $(data.server.php), $(data.time)';
+                result.textContent = `${data.message} PHP ${data.server.php}, ${data.time}`;
             }catch(error){
                 result.textContent = 'Gagal. Semak Apache dan guna http://localhost.';
             }
